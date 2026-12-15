@@ -7,24 +7,23 @@ with an AWS CloudFormation template to deploy a Watchmaker Windows AutoScaling G
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 0.12 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | n/a |
 
 ## Resources
 
-| Name | Type |
-|------|------|
+No resources.
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_AmiId"></a> [AmiId](#input\_AmiId) | (Required) ID of the AMI to launch | `string` | n/a | yes |
 | <a name="input_KeyPairName"></a> [KeyPairName](#input\_KeyPairName) | (Required) Public/private key pairs allow you to securely connect to your instance after it launches | `string` | n/a | yes |
 | <a name="input_Name"></a> [Name](#input\_Name) | (Required) Name of CloudFormation Stack | `string` | n/a | yes |
@@ -85,7 +84,7 @@ with an AWS CloudFormation template to deploy a Watchmaker Windows AutoScaling G
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_watchmaker-win-autoscale"></a> [watchmaker-win-autoscale](#output\_watchmaker-win-autoscale) | CloudFormation stack object for watchmaker-win-autoscale |
 
 <!-- END TFDOCS -->

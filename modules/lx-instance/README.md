@@ -7,24 +7,23 @@ with an AWS CloudFormation template to deploy a Watchmaker Linux Instance.
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 0.12 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | n/a |
 
 ## Resources
 
-| Name | Type |
-|------|------|
+No resources.
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_AmiDistro"></a> [AmiDistro](#input\_AmiDistro) | (Required) Linux distro of the AMI | `string` | n/a | yes |
 | <a name="input_AmiId"></a> [AmiId](#input\_AmiId) | (Required) ID of the AMI to launch | `string` | n/a | yes |
 | <a name="input_KeyPairName"></a> [KeyPairName](#input\_KeyPairName) | (Required) Public/private key pairs allow you to securely connect to your instance after it launches | `string` | n/a | yes |
@@ -81,7 +80,7 @@ with an AWS CloudFormation template to deploy a Watchmaker Linux Instance.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_watchmaker-lx-instance"></a> [watchmaker-lx-instance](#output\_watchmaker-lx-instance) | CloudFormation stack object for watchmaker-lx-instance |
 
 <!-- END TFDOCS -->
